@@ -1,7 +1,5 @@
 # 2026 Achievements
 
-One box = ₱1,000.
-
 ## Acer Nitro V15: ₱29k / ₱67k (₱38k left)
 
 - [x] 1k
