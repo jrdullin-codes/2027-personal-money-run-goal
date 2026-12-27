@@ -51,3 +51,10 @@ One box = ₱1,000.
 - [x] 27k
 - [x] 28k
 - [x] 29k
+
+## Roblox Character Investment ₱336 / ₱336 ✅
+
+- [x] 100
+- [x] 200
+- [x] 300
+- [x] 306
