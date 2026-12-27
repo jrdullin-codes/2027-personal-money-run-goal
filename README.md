@@ -4,7 +4,7 @@
 - Honda Click 125, grey: ₱85,000
 
 ## 1. Money Made (₱10,000 per box)
-- [x ] 10k
+- [x] 10k
 - [ ] 20k
 - [ ] 30k
 - [ ] 40k
