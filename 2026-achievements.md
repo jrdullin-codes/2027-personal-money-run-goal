@@ -2,24 +2,6 @@
 
 One box = ₱1,000.
 
-## Nubia Neo 5 GT 5G: ₱15k / ₱15k ✅
-
-- [x] 1k
-- [x] 2k
-- [x] 3k
-- [x] 4k
-- [x] 5k
-- [x] 6k
-- [x] 7k
-- [x] 8k
-- [x] 9k
-- [x] 10k
-- [x] 11k
-- [x] 12k
-- [x] 13k
-- [x] 14k
-- [x] 15k
-
 ## Acer Nitro V15: ₱29k / ₱67k (₱38k left)
 
 - [x] 1k
@@ -52,6 +34,24 @@ One box = ₱1,000.
 - [x] 28k
 - [x] 29k
 
+## Nubia Neo 5 GT 5G: ₱15k / ₱15k ✅
+
+- [x] 1k
+- [x] 2k
+- [x] 3k
+- [x] 4k
+- [x] 5k
+- [x] 6k
+- [x] 7k
+- [x] 8k
+- [x] 9k
+- [x] 10k
+- [x] 11k
+- [x] 12k
+- [x] 13k
+- [x] 14k
+- [x] 15k
+      
 ## Roblox Character Investment ₱336 / ₱336 ✅
 
 - [x] 100
